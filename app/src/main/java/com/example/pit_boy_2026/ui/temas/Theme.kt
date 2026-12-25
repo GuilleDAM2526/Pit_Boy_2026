@@ -1,6 +1,5 @@
-package com.example.pit_boy_2026.ui.theme
+package com.example.pit_boy_2026.ui.temas
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

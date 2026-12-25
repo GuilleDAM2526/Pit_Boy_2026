@@ -1,4 +1,4 @@
-package com.example.pit_boy_2026.ui.theme
+package com.example.pit_boy_2026.ui.temas
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
