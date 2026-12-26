@@ -2,10 +2,15 @@ package com.example.pit_boy_2026.ui.temas
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Acento
+val ColorAcento = Color(0xFF7CFF6B)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Tema oscuro
+val FondoOscuro = Color(0xFF101810)
+val SuperficieOscura = Color(0xFF1A241A)
+val ContenidoSobreOscuro = Color(0xFFC8E6C0)
+
+// Tema claro
+val FondoClaro = Color(0xFFEAF2E7)
+val SuperficieClara = Color(0xFFF5FAF2)
+val ContenidoSobreClaro = Color(0xFF172017)
